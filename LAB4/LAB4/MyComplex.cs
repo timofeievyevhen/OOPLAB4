@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -17,9 +17,9 @@ namespace LAB4
             this.imaginary = imaginary;
         }
 
-        public MyComplex(double re)
+        public MyComplex(double real)
         {
-            this.real = re;
+            this.real = real;
             this.imaginary = 0;
         }
 
@@ -67,4 +67,3 @@ namespace LAB4
         }
     }
 }
-
