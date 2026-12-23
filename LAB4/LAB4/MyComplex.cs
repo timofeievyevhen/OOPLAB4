@@ -11,10 +11,10 @@ namespace LAB4
         private double real;
         private double imaginary;
 
-        public MyComplex(double re, double im)
+        public MyComplex(double real, double imaginary)
         {
-            this.real = re;
-            this.imaginary = im;
+            this.real = real;
+            this.imaginary = imaginary;
         }
 
         public MyComplex(double re)
@@ -67,3 +67,4 @@ namespace LAB4
         }
     }
 }
+
