@@ -58,7 +58,7 @@ namespace LAB4
             new MyFrac(3, 4),
             new MyFrac(-1, 2),
             new MyFrac(5, 3),
-            new MyFrac(1, -3),
+            new MyFrac(-1, 3),
             new MyFrac(0, 7)
         };
 
@@ -85,3 +85,4 @@ namespace LAB4
         }
     }
 }
+
